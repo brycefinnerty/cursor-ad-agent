@@ -1,0 +1,21 @@
+{
+  "bodies": [
+    "See every failed row.",
+    "see every failed row!",
+    "The export broke — the source ID found it.",
+    "Review each note before the file moves.",
+    "Open the sample report and inspect the rows."
+  ],
+  "titles": [
+    "Trace the failed field",
+    "Read every review note",
+    "Open the sample report",
+    "Check the source record",
+    "Inspect the export"
+  ],
+  "descriptions": [
+    "Source IDs remain attached",
+    "Review notes include timestamps",
+    "Two export steps in the test"
+  ]
+}

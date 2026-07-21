@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "ad_id": "111111111111111",
+      "ad_name": "Fixture Winner",
+      "spend": "20.00",
+      "impressions": "2000",
+      "reach": "1700",
+      "clicks": "35",
+      "actions": [
+        {"action_type": "purchase", "value": "1"}
+      ],
+      "action_values": [
+        {"action_type": "purchase", "value": "50.00"}
+      ],
+      "date_start": "2026-07-11",
+      "date_stop": "2026-07-11"
+    },
+    {
+      "ad_id": "222222222222222",
+      "ad_name": "Fixture Loser",
+      "spend": "20.00",
+      "impressions": "2000",
+      "reach": "1500",
+      "clicks": "8",
+      "actions": [],
+      "action_values": [],
+      "date_start": "2026-07-11",
+      "date_stop": "2026-07-11"
+    },
+    {
+      "ad_id": "333333333333333",
+      "ad_name": "Fixture Watch",
+      "spend": "20.00",
+      "impressions": "2000",
+      "reach": "1600",
+      "clicks": "20",
+      "actions": [
+        {"action_type": "purchase", "value": "1"}
+      ],
+      "action_values": [
+        {"action_type": "purchase", "value": "35.00"}
+      ],
+      "date_start": "2026-07-11",
+      "date_stop": "2026-07-11"
+    },
+    {
+      "ad_id": "444444444444444",
+      "ad_name": "Fixture Insufficient",
+      "spend": "2.00",
+      "impressions": "200",
+      "reach": "190",
+      "clicks": "1",
+      "actions": [],
+      "action_values": [],
+      "date_start": "2026-07-11",
+      "date_stop": "2026-07-11"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+{"event_id":"fixture-created","run_id":"fixture-run","event_type":"run.created","recorded_at":"2026-07-01T00:00:00+00:00","data":{"product":"Fixture Product","objective":"CONVERSIONS"}}
+{"event_id":"fixture-deployed","run_id":"fixture-run","event_type":"ad.deployed","recorded_at":"2026-07-02T00:00:00+00:00","data":{"ads":[{"ad_id":"111111111111111","ad_name":"Fixture Winner"},{"ad_id":"222222222222222","ad_name":"Fixture Loser"},{"ad_id":"333333333333333","ad_name":"Fixture Watch"},{"ad_id":"444444444444444","ad_name":"Fixture Insufficient"}]}}

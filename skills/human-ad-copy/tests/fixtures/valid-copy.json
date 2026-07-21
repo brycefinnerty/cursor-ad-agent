@@ -1,0 +1,21 @@
+{
+  "bodies": [
+    "I spent 47 minutes tracing three broken CSV rows.\n\nThe new error report keeps each source ID beside the failed field. Review the sample file.",
+    "Six export steps became two in the measured test.\n\nOpen the report, then approve or reject each flagged row. See the workflow.",
+    "Your Friday report failed, but the error message names no row.\n\nThis view links every failure to its source record. Inspect the demo.",
+    "See every failed row on one screen.\n\nEach rejection keeps the reviewer's note and timestamp. Open the product tour.",
+    "The pilot covered 12 drafts across four reviewers.\n\nAll approval notes stayed attached through export. Read the test method."
+  ],
+  "titles": [
+    "Fix failed CSV rows",
+    "Six export steps became two",
+    "See the source ID",
+    "Review reports before Friday",
+    "Keep rejected-row notes"
+  ],
+  "descriptions": [
+    "2-step export in the measured test",
+    "Source IDs stay on failed rows",
+    "12 drafts reviewed from one screen"
+  ]
+}

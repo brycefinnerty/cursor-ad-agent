@@ -1,0 +1,19 @@
+{
+  "transient_error": {
+    "error": {
+      "message": "Temporary Meta failure",
+      "type": "OAuthException",
+      "code": 2,
+      "is_transient": true
+    }
+  },
+  "campaign_created": {
+    "id": "120000000000001"
+  },
+  "adset_created": {
+    "id": "120000000000002"
+  },
+  "ad_created": {
+    "id": "120000000000003"
+  }
+}

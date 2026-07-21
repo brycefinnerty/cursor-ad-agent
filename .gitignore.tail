@@ -1,0 +1,15 @@
+# Disposable one-off iteration scripts — local working files, not shipped.
+# They hardcode machine-specific reference paths and personal brand assets.
+scripts/generate-thumbnails.sh
+scripts/generate-thumbnails-*.sh
+scripts/generate-ab-variants*.sh
+scripts/regen-*.sh
+scripts/generate-make-ads-*.sh
+scripts/generate-adtable-*.sh
+scripts/generate-skool-*.sh
+scripts/smoke-test-*.sh
+skills/generate-youtube-thumbnail/scripts/generate-thumbnails-v*.sh
+
+# Generation output scratch dirs
+generated/
+iterations/

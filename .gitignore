@@ -1,0 +1,42 @@
+.env
+.env.*
+!.env.example
+MASTER_CONTEXT.md
+.cursor/skills/
+.cursor/.skills-stage.*/
+.DS_Store
+*.log
+/logs/*.jsonl
+
+# Local vendor-derived reference without redistribution permission.
+/shared/skills/gemini-omni-flash/prompting/guide.md
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+output/
+
+# All reference media is local-only (face photos, product shots, style boards).
+# Drop your refs into references/influencers/, references/products/,
+# references/aesthetics/, etc. — they stay on your machine.
+/references/*
+!/references/README.md
+
+
+# Disposable one-off iteration scripts — local working files, not shipped.
+# They hardcode machine-specific reference paths and personal brand assets.
+scripts/generate-thumbnails.sh
+scripts/generate-thumbnails-*.sh
+scripts/generate-ab-variants*.sh
+scripts/regen-*.sh
+scripts/generate-make-ads-*.sh
+scripts/generate-adtable-*.sh
+scripts/generate-skool-*.sh
+scripts/smoke-test-*.sh
+skills/generate-youtube-thumbnail/scripts/generate-thumbnails-v*.sh
+
+# Generation output scratch dirs
+generated/
+iterations/

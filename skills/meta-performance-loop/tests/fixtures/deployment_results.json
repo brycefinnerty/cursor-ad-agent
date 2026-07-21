@@ -1,0 +1,32 @@
+{
+  "run_id": "fixture-run",
+  "adset_id": "999000111",
+  "dry_run": false,
+  "ads": [
+    {
+      "ad_id": "111111111111111",
+      "ad_name": "Fixture Winner",
+      "type": "image"
+    },
+    {
+      "ad_id": "222222222222222",
+      "ad_name": "Fixture Loser",
+      "type": "video"
+    },
+    {
+      "ad_id": "333333333333333",
+      "ad_name": "Fixture Watch",
+      "type": "image"
+    },
+    {
+      "ad_id": "444444444444444",
+      "ad_name": "Fixture Insufficient",
+      "type": "image"
+    },
+    {
+      "ad_id": "dry_run",
+      "ad_name": "Ignored Dry Run",
+      "type": "image"
+    }
+  ]
+}

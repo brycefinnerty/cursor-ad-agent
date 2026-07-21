@@ -1,0 +1,94 @@
+{
+  "data": [
+    {
+      "ad_id": "111111111111111",
+      "ad_name": "Fixture Winner",
+      "campaign_id": "7001",
+      "campaign_name": "Fixture Campaign",
+      "adset_id": "8001",
+      "adset_name": "Fixture Ad Set",
+      "spend": "100.00",
+      "impressions": "10000",
+      "reach": "8000",
+      "clicks": "200",
+      "ctr": "2.0",
+      "cpm": "10.0",
+      "frequency": "1.25",
+      "actions": [
+        {"action_type": "purchase", "value": "3"},
+        {"action_type": "omni_purchase", "value": "99"}
+      ],
+      "action_values": [
+        {"action_type": "purchase", "value": "300.00"},
+        {"action_type": "omni_purchase", "value": "9999.00"}
+      ],
+      "date_start": "2026-07-06",
+      "date_stop": "2026-07-12"
+    },
+    {
+      "ad_id": "222222222222222",
+      "ad_name": "Fixture Loser",
+      "campaign_id": "7001",
+      "campaign_name": "Fixture Campaign",
+      "adset_id": "8001",
+      "adset_name": "Fixture Ad Set",
+      "spend": "100.00",
+      "impressions": "10000",
+      "reach": "5000",
+      "clicks": "50",
+      "ctr": "0.5",
+      "cpm": "10.0",
+      "frequency": "2.0",
+      "actions": [
+        {"action_type": "purchase", "value": "1"}
+      ],
+      "action_values": [
+        {"action_type": "purchase", "value": "50.00"}
+      ],
+      "date_start": "2026-07-06",
+      "date_stop": "2026-07-12"
+    },
+    {
+      "ad_id": "333333333333333",
+      "ad_name": "Fixture Watch",
+      "campaign_id": "7001",
+      "campaign_name": "Fixture Campaign",
+      "adset_id": "8001",
+      "adset_name": "Fixture Ad Set",
+      "spend": "100.00",
+      "impressions": "10000",
+      "reach": "4000",
+      "clicks": "100",
+      "ctr": "1.0",
+      "cpm": "10.0",
+      "frequency": "2.5",
+      "actions": [
+        {"action_type": "purchase", "value": "2"}
+      ],
+      "action_values": [
+        {"action_type": "purchase", "value": "150.00"}
+      ],
+      "date_start": "2026-07-06",
+      "date_stop": "2026-07-12"
+    },
+    {
+      "ad_id": "444444444444444",
+      "ad_name": "Fixture Insufficient",
+      "campaign_id": "7001",
+      "campaign_name": "Fixture Campaign",
+      "adset_id": "8001",
+      "adset_name": "Fixture Ad Set",
+      "spend": "10.00",
+      "impressions": "1000",
+      "reach": "900",
+      "clicks": "5",
+      "ctr": "0.5",
+      "cpm": "10.0",
+      "frequency": "1.1111",
+      "actions": [],
+      "action_values": [],
+      "date_start": "2026-07-06",
+      "date_stop": "2026-07-12"
+    }
+  ]
+}

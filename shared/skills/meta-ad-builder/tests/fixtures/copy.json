@@ -1,0 +1,21 @@
+{
+  "bodies": [
+    "See the exact workflow before you decide.",
+    "Three manual upload steps become one reviewed deployment.",
+    "The payload stays visible before anything reaches Meta.",
+    "Review the creative. Confirm the destination. Deploy it paused.",
+    "Built for operators who want provenance with every ad."
+  ],
+  "titles": [
+    "Review Before Deployment",
+    "Keep Every Ad Paused",
+    "See the Full Payload",
+    "Track Creative Lineage",
+    "Choose the Right Ad Set"
+  ],
+  "descriptions": [
+    "Dry-run before every deploy",
+    "Explicit account and ad-set routing",
+    "Separate activation confirmation"
+  ]
+}
