@@ -6,6 +6,9 @@ description: |
 
 # Website to HyperFrames
 
+> **Run Chrome steps unsandboxed. Chrome is blocked by the sandbox.** This skill launches Chrome (`npx hyperframes render`, `snapshot` and `validate` use headless Chrome). Claude Code's sandbox kills Chrome at launch (exit 21, "ProcessSingleton" / "Operation not permitted"), so the step returns nothing. Run that command with the sandbox off (`dangerouslyDisableSandbox: true`), and if it still fails say CHECK NOT RUN; never skip it. Verified 2026-12-10: sandboxed exit 21, unsandboxed exit 0.
+
+
 Capture a website, then produce a professional video from it.
 
 Users say things like:

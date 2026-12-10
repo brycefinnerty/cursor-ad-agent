@@ -5,6 +5,9 @@ description: Author a new HyperFrames registry block (caption style, VFX block, 
 
 # Contribute to HyperFrames Registry
 
+> **Run Chrome steps unsandboxed. Chrome is blocked by the sandbox.** This skill launches Chrome (`npx hyperframes render` and `validate` use headless Chrome). Claude Code's sandbox kills Chrome at launch (exit 21, "ProcessSingleton" / "Operation not permitted"), so the step returns nothing. Run that command with the sandbox off (`dangerouslyDisableSandbox: true`), and if it still fails say CHECK NOT RUN; never skip it. Verified 2026-12-10: sandboxed exit 21, unsandboxed exit 0.
+
+
 Guide the user from idea to merged PR for a new registry block or component.
 
 ## Workflow
